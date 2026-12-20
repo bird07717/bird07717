@@ -1,0 +1,87 @@
+<svg width="960" height="230" viewBox="0 0 960 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="960" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="65%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accent-dark" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="50%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="glow-dark" x1="680" y1="0" x2="960" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.02"/>
+    </linearGradient>
+    <pattern id="grid-dark" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.5"/>
+    </pattern>
+    <clipPath id="card-clip-dark">
+      <rect x="0.75" y="0.75" width="958.5" height="228.5" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <!-- Card Container -->
+  <rect x="0.75" y="0.75" width="958.5" height="228.5" rx="14" fill="url(#bg-dark)" stroke="#30363D" stroke-width="1.5"/>
+  <rect x="1" y="1" width="958" height="228" rx="14" fill="url(#grid-dark)"/>
+  <circle cx="845" cy="115" r="145" fill="url(#glow-dark)" clip-path="url(#card-clip-dark)"/>
+
+  <!-- Top Accent Bar -->
+  <rect x="0" y="0" width="960" height="4" fill="url(#accent-dark)" clip-path="url(#card-clip-dark)"/>
+
+  <!-- Right-side Minimal Architectural Diagram Motif -->
+  <g transform="translate(655, 42)" opacity="0.96">
+    <rect x="0" y="0" width="260" height="146" rx="10" fill="#161B22" fill-opacity="0.92" stroke="#30363D" stroke-width="1.2"/>
+    <text x="18" y="25" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" font-weight="700" fill="#60A5FA" letter-spacing="1.2">BUILDER LOOP</text>
+    <line x1="18" y1="35" x2="242" y2="35" stroke="#21262D" stroke-width="1"/>
+
+    <!-- Node 1 -->
+    <circle cx="28" cy="57" r="4.5" fill="#60A5FA"/>
+    <text x="42" y="61" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="600" fill="#F1F5F9">Product Insight</text>
+    <text x="242" y="61" text-anchor="end" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#94A3B8">痛点定义 · 交互边界</text>
+
+    <!-- Connector -->
+    <line x1="28" y1="64" x2="28" y2="83" stroke="#3B82F6" stroke-width="1.5" stroke-dasharray="2 2"/>
+
+    <!-- Node 2 -->
+    <circle cx="28" cy="91" r="4.5" fill="#3B82F6"/>
+    <text x="42" y="95" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="600" fill="#F1F5F9">Agent Architecture</text>
+    <text x="242" y="95" text-anchor="end" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#94A3B8">RAG · 路由 · 评测</text>
+
+    <!-- Connector -->
+    <line x1="28" y1="98" x2="28" y2="117" stroke="#3B82F6" stroke-width="1.5" stroke-dasharray="2 2"/>
+
+    <!-- Node 3 -->
+    <circle cx="28" cy="125" r="4.5" fill="#34D399"/>
+    <text x="42" y="129" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="600" fill="#F1F5F9">Full-Stack Ship</text>
+    <text x="242" y="129" text-anchor="end" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#94A3B8">全栈上线 · 业务闭环</text>
+  </g>
+
+  <!-- Left Content -->
+  <!-- Eyebrow Pill -->
+  <rect x="40" y="34" width="234" height="24" rx="12" fill="#172554" stroke="#1E40AF" stroke-width="1"/>
+  <circle cx="54" cy="46" r="3.5" fill="#60A5FA"/>
+  <text x="64" y="50" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="600" fill="#93C5FD" letter-spacing="0.4">AI AGENT × PRODUCT ENGINEER</text>
+
+  <!-- Name -->
+  <text x="40" y="102" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="700" fill="#F8FAFC" letter-spacing="0.5">JiaHao Wang <tspan fill="#475569" font-weight="300">/</tspan> <tspan font-size="30" font-weight="700">王家豪</tspan></text>
+
+  <!-- Tagline -->
+  <text x="40" y="135" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="14.5" font-weight="500" fill="#CBD5E1">Turning probabilistic LLMs into reliable, controllable production systems.</text>
+  <text x="40" y="158" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" fill="#94A3B8">技术深度 × 产品判断力 — 从一线痛点与交互范式定义出发，以生产级工程标准交付 AI Agent 系统</text>
+
+  <!-- Bottom Meta Chips -->
+  <g transform="translate(40, 178)">
+    <rect x="0" y="0" width="202" height="26" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <text x="12" y="17" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="500" fill="#E2E8F0">上海 · 杭州 · 深圳</text>
+    <text x="190" y="17" text-anchor="end" font-family="Segoe UI, sans-serif" font-size="10.5" font-weight="600" fill="#60A5FA">6m+ 实习</text>
+
+    <rect x="212" y="0" width="154" height="26" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <text x="224" y="17" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="500" fill="#E2E8F0">Python · Go · Java · TS</text>
+
+    <rect x="376" y="0" width="176" height="26" rx="6" fill="#064E3B" fill-opacity="0.45" stroke="#065F46" stroke-width="1"/>
+    <circle cx="389" cy="13" r="3.5" fill="#34D399"/>
+    <text x="399" y="17" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="600" fill="#6EE7B7">Open to AI Opportunities</text>
+  </g>
+</svg>
