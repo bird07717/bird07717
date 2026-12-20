@@ -1,53 +1,83 @@
 <div align="left">
 
-# Hi, I'm JiaHao Wang (王家豪) 👋
+# JiaHao Wang · 王家豪
 
-**AI Agent Engineer · Full-Stack & Product-Minded**  
-专注把大语言模型与 Agent 能力真正落地到复杂业务现场——兼具**端到端全栈工程交付**、**产品设计与架构权衡**及**一线业务闭环推进**能力。
+**AI Agent & Product-Minded Engineer**  
+*Turning probabilistic LLMs into reliable, controllable production systems.*
 
-[![Role](https://img.shields.io/badge/Focus-AI%20Agent%20%2F%20RAG%20%2F%20Full--Stack-1D4ED8?style=flat-square)](#featured-projects)
-[![Location](https://img.shields.io/badge/Location-Shanghai%20%2F%20Hangzhou-0F172A?style=flat-square)](#)
-[![Status](https://img.shields.io/badge/Status-Open%20to%20AI%20Internships%20(6m%2B)-059669?style=flat-square)](#lets-connect)
-[![Email](https://img.shields.io/badge/Email-2198215897%40qq.com-334155?style=flat-square&logo=maildotru&logoColor=white)](mailto:2198215897@qq.com)
+专注于 **AI Agent 架构设计、人机交互范式与全栈生产落地**——既从一线业务与用户体验出发定义产品边界，也用扎实的工程纪律将系统完整交付上线。
+
+[![Location](https://img.shields.io/badge/Shanghai%20%2F%20Hangzhou-18181B?style=flat-square)](#)
+[![Focus](https://img.shields.io/badge/AI%20Agent%20%C2%B7%20Product%20Engineering-1D4ED8?style=flat-square)](#selected-works)
+[![Email](https://img.shields.io/badge/2198215897%40qq.com-3F3F46?style=flat-square&logo=maildotru&logoColor=white)](mailto:2198215897@qq.com)
 
 </div>
 
 ---
 
-### What I Build & Care About
+### How I Think & Build
 
-- **AI Agent & Production RAG**：文档级混合召回（Vector + BM25 + RRF / Rerank）、多模态摄取与版本化索引治理、分级路由（Rule → Template → Function Calling）、Skills / Workflow 编排与 Golden Set 量化评测（Eval）。
-- **End-to-End Full-Stack Delivery**：独立承担 `Python (FastAPI)` / `Go (Gin)` / `Java (Spring Boot)` 服务端、`Vue 3 / React / TypeScript` 前端、SSE / WebSocket 流式交互及 Docker / CI 工程化交付。
-- **Product Sense & Business Alignment**：从真实业务痛点出发做系统取舍（延迟 vs Token 成本、前置拒答与幻觉边界、B 端状态机与 RBAC / 多租户建模、异常优雅降级），擅长对接一线用户与产研团队推进方案从 0 到 1 上线。
-
----
-
-### Featured Projects
-
-| Project | Highlights (AI · Engineering · Product) | Tech Stack |
-| :--- | :--- | :--- |
-| **[ShipRAG](https://github.com/bird07717/ShipRAG)**<br><sub>企业级文档 RAG 技术支持平台</sub> | 让 LLM 读完整份手册再回答，解决长篇设备手册断章取义与图文割裂；实现文档卡片+切片双路召回、RQ 异步版本化索引、检索前拒答边界、SSE 图文流式交付与 Golden Set / Trace 评测调优。 | `Python` `FastAPI` `Vue 3` `PostgreSQL/pgvector` `Redis/RQ` `MinIO` |
-| **[Voice Canvas](https://github.com/bird07717/voice-canvas)**<br><sub>可控式语音绘图 AI Agent</sub> | 将自然语言收敛为可编辑、可回溯的 `DrawCommand` 协议；设计“本地规则 → 场景模板 → LLM Function Calling”三级路由权衡延迟与成本，结合 `ScenePlan` 与混合 RAG 抑制 SVG 幻觉并支持优雅降级。 | `TypeScript` `React` `Konva` `FastAPI` `Function Calling` `RAG` |
-| **[DBwork](https://github.com/bird07717/DBwork)**<br><sub>城市公交客流分析与智能调度 Agent</sub> | 面向交通 B 端场景的双身份多端 Web 平台：自然语言客流分析 AI 助手 + 后台线路/班次/车辆调度建议，前后端与 AI 微服务全栈解耦交付。 | `Vue 3` `Spring Boot` `FastAPI` `MySQL` `Redis` `ECharts` |
-| **[GoTaskQueue](https://github.com/bird07717/GoTaskQueue)**<br><sub>高可靠异步任务队列系统</sub> | 聚焦分布式后端基础能力，实现任务提交、延迟调度、Worker 并发消费、失败重试、死信队列（DLQ）及可观测性监控。 | `Go` `Redis Streams` `PostgreSQL` `Docker` |
-| **[AI Chat Groups](https://github.com/bird07717/ai_chatWeb)**<br><sub>多角色 AI 群聊与文档分析系统</sub> | 工程规范完善的后端实战：分层架构、会话隔离、OpenAI 兼容接入、多格式文档分析、Token 统计、真实依赖集成测试与 GitHub Actions CI。 | `Go` `Gin` `MySQL` `Redis` `GitHub Actions` |
+- **用产品边界驾驭模型的不确定性**  
+  不为了用 AI 而堆模型。先拆解真实业务里的信任盲区与成本结构——用确定性门禁拦住低价值调用，用证据红线、前置拒答与人工确认机制，让 B 端用户敢在关键场景里放心使用 AI。
+- **把模糊的生成体验，收敛成可控的交互协议**  
+  好的 AI 产品不是“抽盲盒”。通过分层路由、语义歧义澄清、结构化执行协议与失败优雅降级，在速度、Token 成本与用户掌控感之间找到最优平衡。
+- **兼具产品直觉与生产级工程纪律**  
+  能走到一线访谈用户、写清 PRD 与状态机，也能独立扛起前后端全栈开发、ADR 架构沉淀、自动化回归测试与真实模型 Golden Set 评测，完整打通 `0 → 1 → 稳定运行`。
 
 ---
 
-### Tech Stack
+### Selected Works
 
-- **AI & Agent**：`RAG` · `Function Calling / Tool Calling` · `LangChain / LangGraph` · `AI Skills & Workflow` · `Golden Set Eval` · `Prompt Engineering` · `Claude Code / TRAE`
-- **Backend**：`Python / FastAPI` · `Go / Gin` · `Java / Spring Boot (RuoYi)` · `SSE / WebSocket` · `RESTful API`
-- **Frontend**：`TypeScript` · `Vue 3` · `React` · `Konva` · `Element Plus` · `Zustand` · `uni-app`
-- **Data & Infra**：`PostgreSQL / pgvector` · `MySQL` · `Redis / RQ / Streams` · `RocketMQ` · `MinIO` · `Docker Compose` · `Nginx` · `GitHub Actions`
-- **Product & Delivery**：`需求调研与 PRD` · `Figma 原型` · `B 端状态机与 RBAC 建模` · `SQL 数据分析` · `Trace 链路定位`
+#### [ShipRAG](https://github.com/bird07717/ShipRAG) — 让 LLM 读完整份手册再回答，而不是对着碎片猜答案
+> 面向工程现场的企业级知识库与技术支持问答平台（已部署生产环境）
+
+- **产品洞察**：传统切片 RAG 会把设备手册的操作步骤、适用前提与安全警告切散，导致模型“看片段猜答案”。ShipRAG 重构为 **「检索找对文档 + 隐藏全文双 LLM 读完整手册」**，将查询理解与回答生成彻底解耦。
+- **可信与运维体验**：引入确定性零模型门禁、检索前超范围收口、图文混排 SSE 流式交付，以及版本化可回滚索引与独立鉴权 Assistant API，让非技术运营与外部业务都能低门槛接入。
+- **工程纪律**：沉淀 **40+ 份 ADR 架构决策记录**、**49 个数据库迁移**、**1,000+ 后端测试**与 **53 个真实模型黄金回归用例**。  
+`Python · FastAPI · Vue 3 · TypeScript · PostgreSQL/ParadeDB · Redis/RQ · MinIO`
 
 ---
 
-### Let's Connect
+#### [Voice Canvas](https://github.com/bird07717/voice-canvas) — 把语音创作收敛为“可编辑、可反悔”的确定性画布
+> 可控式语音绘图 AI Agent（七牛云 × XEngineer 实战作品）
 
-南通大学 2028 届本科生（大三），已有两段企业级 AI 研发实习经历（海兰信 · 卓易科技）。  
-如果你正在寻找一位**写得了生产级全栈、踩过真实 RAG/Agent 落地坑、同时具备产品思维与沟通推进力**的 AI Agent / FDE 实习生，欢迎随时联系：
+- **交互范式创新**：解决传统文生图“不可控、难局部微调”的痛点，所有自然语言指令统一收敛为结构化 `DrawCommand` 协议；内置语义选择器，支持“左边的树”“最大的气球”等模糊指代，遇歧义主动高亮追问确认。
+- **架构权衡与优雅降级**：设计 **本地规则 → 场景模板 → 受 RAG 约束的 Function Calling → 开放创作** 分层路由权衡响应速度与成本；引入 `ScenePlan` 构图约束，SVG 校验失败时无缝复用同一规划降级为可编辑对象，保证创作永不中断。  
+`TypeScript · React · Konva · FastAPI · Function Calling · Controlled RAG`
 
-- **Email**：`2198215897@qq.com`
-- **Location**：上海 / 杭州（每周 5 天，可稳定实习 6 个月+）
+---
+
+#### [DBwork](https://github.com/bird07717/DBwork) — 城市公交客流分析与智能调度 Agent 平台
+> 面向真实交通运营场景的双角色 B 端 AI Web 平台
+
+- **业务闭环设计**：拆分“游客免登录自然语言客流洞察”与“管理员线路/班次治理及 AI 调度建议”双视角体验，打通地图可视化、数据分析与智能决策链路。  
+`Vue 3 · TypeScript · ECharts · Spring Boot · FastAPI · MySQL · Redis`
+
+---
+
+### Engineering Foundations
+
+除了 AI 应用与产品设计，我同样重视高可靠后端基础设施与工程规范：
+
+- **[GoTaskQueue](https://github.com/bird07717/GoTaskQueue)** — 基于 `Go · Redis Streams · PostgreSQL` 构建的高可靠异步任务队列，完整实现延迟调度、并发消费、失败重试、死信队列（DLQ）与可观测性。
+- **[AI Chat Groups](https://github.com/bird07717/ai_chatWeb)** — 基于 `Go · Gin · MySQL · Redis` 的多角色 AI 群聊与文档分析系统，强调清晰分层架构、真实依赖集成测试与 GitHub Actions CI。
+
+---
+
+### Toolkit
+
+| Dimension | Stack & Practices |
+| :--- | :--- |
+| **AI & Agent** | `Production RAG` · `Function Calling / Tool Use` · `Multi-tier Routing` · `Workflow / Skills` · `Golden Set Eval` · `Prompt & Context Engineering` |
+| **Product & Craft** | `一线用户访谈与需求定义` · `交互协议与容错设计` · `B 端状态机与 RBAC 建模` · `ADR 架构决策` · `延迟 / Token 成本权衡` |
+| **Full-Stack** | `Python (FastAPI)` · `Go (Gin)` · `Java (Spring Boot)` · `TypeScript` · `Vue 3` · `React` · `SSE / WebSocket` · `Konva` |
+| **Data & Infra** | `PostgreSQL / pgvector` · `MySQL` · `Redis / RQ / Streams` · `RocketMQ` · `MinIO` · `Docker Compose` · `GitHub Actions` |
+
+---
+
+<div align="left">
+
+南通大学 2028 届本科（大三），已有两段企业级 AI 研发实习经历（海兰信 · 卓易科技）。  
+寻找 **上海 / 杭州** 长期实习（每周 5 天，6 个月+）——欢迎聊聊 **AI Agent 开发 / AI 应用工程 / FDE / 技术型 AI 产品**。
+
+</div>
