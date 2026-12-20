@@ -1,83 +1,95 @@
-<div align="left">
-
-# JiaHao Wang · 王家豪
-
-**AI Agent & Product-Minded Engineer**  
-*Turning probabilistic LLMs into reliable, controllable production systems.*
-
-专注于 **AI Agent 架构设计、人机交互范式与全栈生产落地**——既从一线业务与用户体验出发定义产品边界，也用扎实的工程纪律将系统完整交付上线。
-
-[![Location](https://img.shields.io/badge/Shanghai%20%2F%20Hangzhou-18181B?style=flat-square)](#)
-[![Focus](https://img.shields.io/badge/AI%20Agent%20%C2%B7%20Product%20Engineering-1D4ED8?style=flat-square)](#selected-works)
-[![Email](https://img.shields.io/badge/2198215897%40qq.com-3F3F46?style=flat-square&logo=maildotru&logoColor=white)](mailto:2198215897@qq.com)
-
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+    <img alt="JiaHao Wang - AI Agent & Product Engineer" src="./assets/banner-light.svg" width="100%" />
+  </picture>
 </div>
 
----
+<br />
 
-### How I Think & Build
+### Engineering × Product — 双核能力
 
-- **用产品边界驾驭模型的不确定性**  
-  不为了用 AI 而堆模型。先拆解真实业务里的信任盲区与成本结构——用确定性门禁拦住低价值调用，用证据红线、前置拒答与人工确认机制，让 B 端用户敢在关键场景里放心使用 AI。
-- **把模糊的生成体验，收敛成可控的交互协议**  
-  好的 AI 产品不是“抽盲盒”。通过分层路由、语义歧义澄清、结构化执行协议与失败优雅降级，在速度、Token 成本与用户掌控感之间找到最优平衡。
-- **兼具产品直觉与生产级工程纪律**  
-  能走到一线访谈用户、写清 PRD 与状态机，也能独立扛起前后端全栈开发、ADR 架构沉淀、自动化回归测试与真实模型 Golden Set 评测，完整打通 `0 → 1 → 稳定运行`。
-
----
-
-### Selected Works
-
-#### [ShipRAG](https://github.com/bird07717/ShipRAG) — 让 LLM 读完整份手册再回答，而不是对着碎片猜答案
-> 面向工程现场的企业级知识库与技术支持问答平台（已部署生产环境）
-
-- **产品洞察**：传统切片 RAG 会把设备手册的操作步骤、适用前提与安全警告切散，导致模型“看片段猜答案”。ShipRAG 重构为 **「检索找对文档 + 隐藏全文双 LLM 读完整手册」**，将查询理解与回答生成彻底解耦。
-- **可信与运维体验**：引入确定性零模型门禁、检索前超范围收口、图文混排 SSE 流式交付，以及版本化可回滚索引与独立鉴权 Assistant API，让非技术运营与外部业务都能低门槛接入。
-- **工程纪律**：沉淀 **40+ 份 ADR 架构决策记录**、**49 个数据库迁移**、**1,000+ 后端测试**与 **53 个真实模型黄金回归用例**。  
-`Python · FastAPI · Vue 3 · TypeScript · PostgreSQL/ParadeDB · Redis/RQ · MinIO`
-
----
-
-#### [Voice Canvas](https://github.com/bird07717/voice-canvas) — 把语音创作收敛为“可编辑、可反悔”的确定性画布
-> 可控式语音绘图 AI Agent（七牛云 × XEngineer 实战作品）
-
-- **交互范式创新**：解决传统文生图“不可控、难局部微调”的痛点，所有自然语言指令统一收敛为结构化 `DrawCommand` 协议；内置语义选择器，支持“左边的树”“最大的气球”等模糊指代，遇歧义主动高亮追问确认。
-- **架构权衡与优雅降级**：设计 **本地规则 → 场景模板 → 受 RAG 约束的 Function Calling → 开放创作** 分层路由权衡响应速度与成本；引入 `ScenePlan` 构图约束，SVG 校验失败时无缝复用同一规划降级为可编辑对象，保证创作永不中断。  
-`TypeScript · React · Konva · FastAPI · Function Calling · Controlled RAG`
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>AI Agent 与全栈工程深度</strong><br />
+      <sub>把概率性的大模型变成稳定、可观测、可回滚的生产系统</sub>
+      <br /><br />
+      • <b>生产级 RAG 架构</b>：文档级双路召回、隐藏全文双 LLM 解耦、版本化索引治理与模型身份指纹校验<br />
+      • <b>可控 Agent 编排</b>：分层意图路由、Function Calling / 受控 RAG 约束、AI Skills 与企业 Workflow 落地<br />
+      • <b>全栈与工程纪律</b>：<code>Python / Go / Java / TypeScript</code> 端到端交付、ADR 决策沉淀、千级自动化测试与 Golden Set 回归评测
+    </td>
+    <td width="50%" valign="top">
+      <strong>AI 产品思维与业务闭环</strong><br />
+      <sub>从真实一线痛点出发定义产品边界，拒绝“为了套壳而 AI”</sub>
+      <br /><br />
+      • <b>需求洞察与方案定义</b>：深入产线与业务方访谈，独立完成 PRD、交互原型、B 端状态机与 RBAC / 多租户建模<br />
+      • <b>AI 交互范式与容错</b>：确定性零模型门禁、前置拒答红线、语义歧义高亮追问确认与失败优雅降级<br />
+      • <b>商业权衡与指标驱动</b>：平衡首字延迟、Token 成本与可信体验，围绕真实业务周期与评测指标持续迭代
+    </td>
+  </tr>
+</table>
 
 ---
 
-#### [DBwork](https://github.com/bird07717/DBwork) — 城市公交客流分析与智能调度 Agent 平台
-> 面向真实交通运营场景的双角色 B 端 AI Web 平台
+### Selected Works · 代表作策展
 
-- **业务闭环设计**：拆分“游客免登录自然语言客流洞察”与“管理员线路/班次治理及 AI 调度建议”双视角体验，打通地图可视化、数据分析与智能决策链路。  
-`Vue 3 · TypeScript · ECharts · Spring Boot · FastAPI · MySQL · Redis`
+<table>
+  <tr>
+    <td colspan="2" valign="top">
+      <b><a href="https://github.com/bird07717/ShipRAG">ShipRAG</a></b> &nbsp;·&nbsp; <em>让 LLM 读完整份手册再回答，而不是对着几段碎片猜答案</em>
+      <br />
+      <sub>面向工程现场的企业级知识库与技术支持问答平台（已部署生产环境）</sub>
+      <br /><br />
+      <b>产品设计</b> — 切中长篇设备手册切片 RAG“断章取义、丢失操作前提与警告”的现场痛点；引入确定性门禁拦截寒暄（零模型消耗）、检索前超范围收口、人工确认门禁、图文混排 SSE 流式溯源，以及独立鉴权 Assistant API，让业务方低门槛接入并敢于信任。<br />
+      <b>技术实现</b> — 设计「检索找对文档 + 隐藏全文双 LLM 读完整手册」链路，构建 RQ 异步版本化可回滚索引与模型指纹校验；沉淀 <b>40+ ADR 架构决策记录</b>、<b>49 个数据库迁移</b>、<b>1,000+ 后端测试</b>与 <b>53 条真实模型黄金回归集</b>。<br /><br />
+      <code>Python</code> <code>FastAPI</code> <code>Vue 3</code> <code>TypeScript</code> <code>PostgreSQL / ParadeDB</code> <code>Redis / RQ</code> <code>MinIO</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/bird07717/voice-canvas">Voice Canvas</a></b><br />
+      <sub>可控式语音绘图 AI Agent · 七牛云实战作品</sub>
+      <br /><br />
+      <b>产品交互</b> — 解决传统文生图“抽盲盒、难局部微调”痛点；所有语音指令收敛为可编辑、可回溯的 <code>DrawCommand</code> 协议，语义选择器支持“左边的树”等模糊指代并在歧义时高亮追问确认。<br /><br />
+      <b>技术架构</b> — 设计「本地规则 → 场景模板 → 受 RAG 约束 Function Calling → 开放创作」分层路由权衡速度与成本；引入 <code>ScenePlan</code> 构图约束，SVG 校验失败时复用同一规划无缝降级为可编辑对象。<br /><br />
+      <code>TypeScript</code> <code>React</code> <code>Konva</code> <code>FastAPI</code> <code>Controlled RAG</code>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/bird07717/DBwork">DBwork</a></b><br />
+      <sub>城市公交客流分析与智能调度 Agent 平台</sub>
+      <br /><br />
+      <b>产品闭环</b> — 面向真实城市公交运营场景设计双角色体验：游客端免登录即可通过自然语言助手洞察线路与客流；管理端闭环治理线路、车辆、班次数据并获取 AI 调度建议。<br /><br />
+      <b>技术架构</b> — 前后端与 AI 微服务三端解耦（Vue 3 + Spring Boot + FastAPI），结合 ECharts、腾讯地图 GL、MySQL 与 Redis 实现实时可视化分析与智能决策。<br /><br />
+      <code>Vue 3</code> <code>Spring Boot</code> <code>FastAPI</code> <code>MySQL</code> <code>Redis</code> <code>ECharts</code>
+    </td>
+  </tr>
+</table>
+
+### Engineering Foundations · 底层工程底座
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/bird07717/GoTaskQueue">GoTaskQueue</a></b><br />
+      <sub>高可靠分布式异步任务队列引擎</sub><br /><br />
+      基于 <code>Go · Redis Streams · PostgreSQL</code> 实现任务提交、延迟调度、Worker 并发消费、失败重试、死信队列（DLQ）与全链路可观测性，验证高可靠后端基础设施功底。
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/bird07717/ai_chatWeb">AI Chat Groups</a></b><br />
+      <sub>工程化多角色 AI 群聊与文档分析系统</sub><br /><br />
+      基于 <code>Go · Gin · MySQL · Redis</code> 构建的分层架构应用，完整覆盖会话隔离、多格式文档分析、Token 统计、真实依赖集成测试与 GitHub Actions CI 流水线。
+    </td>
+  </tr>
+</table>
 
 ---
 
-### Engineering Foundations
-
-除了 AI 应用与产品设计，我同样重视高可靠后端基础设施与工程规范：
-
-- **[GoTaskQueue](https://github.com/bird07717/GoTaskQueue)** — 基于 `Go · Redis Streams · PostgreSQL` 构建的高可靠异步任务队列，完整实现延迟调度、并发消费、失败重试、死信队列（DLQ）与可观测性。
-- **[AI Chat Groups](https://github.com/bird07717/ai_chatWeb)** — 基于 `Go · Gin · MySQL · Redis` 的多角色 AI 群聊与文档分析系统，强调清晰分层架构、真实依赖集成测试与 GitHub Actions CI。
-
----
-
-### Toolkit
-
-| Dimension | Stack & Practices |
-| :--- | :--- |
-| **AI & Agent** | `Production RAG` · `Function Calling / Tool Use` · `Multi-tier Routing` · `Workflow / Skills` · `Golden Set Eval` · `Prompt & Context Engineering` |
-| **Product & Craft** | `一线用户访谈与需求定义` · `交互协议与容错设计` · `B 端状态机与 RBAC 建模` · `ADR 架构决策` · `延迟 / Token 成本权衡` |
-| **Full-Stack** | `Python (FastAPI)` · `Go (Gin)` · `Java (Spring Boot)` · `TypeScript` · `Vue 3` · `React` · `SSE / WebSocket` · `Konva` |
-| **Data & Infra** | `PostgreSQL / pgvector` · `MySQL` · `Redis / RQ / Streams` · `RocketMQ` · `MinIO` · `Docker Compose` · `GitHub Actions` |
-
----
-
-<div align="left">
-
-南通大学 2028 届本科（大三），已有两段企业级 AI 研发实习经历（海兰信 · 卓易科技）。  
-寻找 **上海 / 杭州** 长期实习（每周 5 天，6 个月+）——欢迎聊聊 **AI Agent 开发 / AI 应用工程 / FDE / 技术型 AI 产品**。
-
+<div align="center">
+  <sub>
+    南通大学 2028 届本科（大三） · 两段企业级 AI 实习经历（海兰信 · 卓易科技）<br />
+    求职意向：<b>AI Agent 开发 / AI 应用工程 / FDE / 技术型 AI 产品（实习）</b> · <b>上海 / 杭州 / 深圳</b> · 每周 5 天，可实习 6 个月+<br /><br />
+    <a href="mailto:2198215897@qq.com"><b>2198215897@qq.com</b></a> &nbsp;·&nbsp; <a href="https://github.com/bird07717?tab=repositories"><b>All Repositories</b></a>
+  </sub>
 </div>
