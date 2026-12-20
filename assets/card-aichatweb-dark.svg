@@ -1,0 +1,45 @@
+<svg width="472" height="248" viewBox="0 0 472 248" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="aichatweb-clip-dark">
+      <rect x="0.75" y="0.75" width="470.5" height="246.5" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="470.5" height="246.5" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1.4"/>
+  <rect x="0" y="0" width="472" height="3.2" fill="#60A5FA" clip-path="url(#aichatweb-clip-dark)"/>
+
+  <!-- Badges -->
+  <rect x="22" y="20" width="145" height="20" rx="4" fill="#172554" stroke="#1E40AF" stroke-width="0.8"/>
+  <text x="94.5" y="33.5" text-anchor="middle" font-family="Consolas, Segoe UI, ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#60A5FA">05 · AI BACKEND &amp; CI</text>
+
+  <rect x="352" y="20" width="98" height="20" rx="4" fill="#042F2E" stroke="#115E59" stroke-width="0.8"/>
+  <text x="401.0" y="33.5" text-anchor="middle" font-family="Consolas, Segoe UI, ui-monospace, monospace" font-size="9.3" font-weight="600" fill="#2DD4BF">OPEN SOURCE ↗</text>
+
+  <!-- Title & Subtitle -->
+  <text x="22" y="66" font-family="Segoe UI, PingFang SC, Microsoft YaHei, -apple-system, BlinkMacSystemFont, sans-serif" font-size="17.5" font-weight="700" fill="#F8FAFC">AI Chat Groups</text>
+  <text x="22" y="86" font-family="Segoe UI, PingFang SC, Microsoft YaHei, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.8" fill="#8B949E">工程化 Go + Gin 多角色 AI 群聊与多格式文档分析系统</text>
+
+  <line x1="22" y1="98" x2="450" y2="98" stroke="#21262D" stroke-width="1.1"/>
+
+  <!-- PRODUCT -->
+  <rect x="22" y="110" width="58" height="18" rx="4" fill="#042F2E" stroke="#115E59" stroke-width="0.8"/>
+  <text x="51" y="122.5" text-anchor="middle" font-family="Consolas, Segoe UI, ui-monospace, monospace" font-size="9" font-weight="700" fill="#2DD4BF">PRODUCT</text>
+  <text x="90" y="123" font-family="Segoe UI, PingFang SC, Microsoft YaHei, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.6" fill="#CBD5E1">支持自定义多 AI 角色、会话隔离、多格式文档辅助分析（PDF/DOCX）</text>
+  <text x="90" y="140" font-family="Segoe UI, PingFang SC, Microsoft YaHei, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.6" fill="#CBD5E1">与实时 Token 用量可观测统计，兼顾交互灵活度与成本透明。</text>
+
+  <!-- SYSTEM -->
+  <rect x="22" y="156" width="58" height="18" rx="4" fill="#172554" stroke="#1E40AF" stroke-width="0.8"/>
+  <text x="51" y="168.5" text-anchor="middle" font-family="Consolas, Segoe UI, ui-monospace, monospace" font-size="9" font-weight="700" fill="#60A5FA">SYSTEM</text>
+  <text x="90" y="169" font-family="Segoe UI, PingFang SC, Microsoft YaHei, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.6" fill="#CBD5E1">高规范 Go 分层架构，MySQL 持久化与 Redis 健康检查及安全防护；</text>
+  <text x="90" y="186" font-family="Segoe UI, PingFang SC, Microsoft YaHei, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.6" fill="#CBD5E1">Docker Compose 编排、真实依赖集成测试与 GitHub Actions CI。</text>
+
+  <line x1="22" y1="201" x2="450" y2="201" stroke="#21262D" stroke-width="1"/>
+
+  <!-- Stack Chips -->
+  <rect x="22" y="213" width="36" height="21" rx="5" fill="#0D1117" stroke="#30363D" stroke-width="1"/><text x="40.0" y="227" text-anchor="middle" font-family="Consolas, Segoe UI, ui-monospace, monospace" font-size="10.2" font-weight="500" fill="#C9D1D9">Go</text>
+  <rect x="64" y="213" width="36" height="21" rx="5" fill="#0D1117" stroke="#30363D" stroke-width="1"/><text x="82.0" y="227" text-anchor="middle" font-family="Consolas, Segoe UI, ui-monospace, monospace" font-size="10.2" font-weight="500" fill="#C9D1D9">Gin</text>
+  <rect x="106" y="213" width="48" height="21" rx="5" fill="#0D1117" stroke="#30363D" stroke-width="1"/><text x="130.0" y="227" text-anchor="middle" font-family="Consolas, Segoe UI, ui-monospace, monospace" font-size="10.2" font-weight="500" fill="#C9D1D9">MySQL</text>
+  <rect x="160" y="213" width="48" height="21" rx="5" fill="#0D1117" stroke="#30363D" stroke-width="1"/><text x="184.0" y="227" text-anchor="middle" font-family="Consolas, Segoe UI, ui-monospace, monospace" font-size="10.2" font-weight="500" fill="#C9D1D9">Redis</text>
+  <rect x="214" y="213" width="54" height="21" rx="5" fill="#0D1117" stroke="#30363D" stroke-width="1"/><text x="241.0" y="227" text-anchor="middle" font-family="Consolas, Segoe UI, ui-monospace, monospace" font-size="10.2" font-weight="500" fill="#C9D1D9">Docker</text>
+  <rect x="274" y="213" width="36" height="21" rx="5" fill="#0D1117" stroke="#30363D" stroke-width="1"/><text x="292.0" y="227" text-anchor="middle" font-family="Consolas, Segoe UI, ui-monospace, monospace" font-size="10.2" font-weight="500" fill="#C9D1D9">CI</text>
+</svg>
