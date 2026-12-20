@@ -1,0 +1,39 @@
+<svg width="960" height="178" viewBox="0 0 960 178" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Left Card: Engineering -->
+  <rect x="0.75" y="0.75" width="468.5" height="176.5" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4"/>
+  <rect x="24" y="22" width="4" height="18" rx="2" fill="#2563EB"/>
+  <text x="38" y="36" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A">Engineering · AI 与全栈工程</text>
+  <text x="444" y="35" text-anchor="end" font-family="Segoe UI, sans-serif" font-size="10.5" font-weight="600" fill="#2563EB" letter-spacing="0.8">BUILD</text>
+  <line x1="24" y1="52" x2="444" y2="52" stroke="#F1F5F9" stroke-width="1.2"/>
+
+  <!-- Item 1 -->
+  <circle cx="30" cy="76" r="3.2" fill="#2563EB"/>
+  <text x="44" y="80" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" fill="#334155"><tspan font-weight="700" fill="#0F172A">生产级 RAG</tspan> — 文档级双路召回、隐藏全文双 LLM、版本化索引</text>
+
+  <!-- Item 2 -->
+  <circle cx="30" cy="112" r="3.2" fill="#2563EB"/>
+  <text x="44" y="116" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" fill="#334155"><tspan font-weight="700" fill="#0F172A">可控 Agent</tspan> — 分层路由、Function Calling、受控 RAG 与 Eval</text>
+
+  <!-- Item 3 -->
+  <circle cx="30" cy="148" r="3.2" fill="#2563EB"/>
+  <text x="44" y="152" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" fill="#334155"><tspan font-weight="700" fill="#0F172A">全栈交付</tspan> — Python / Go / Java / TS、ADR 与千级自动化测试</text>
+
+  <!-- Right Card: Product -->
+  <rect x="490.75" y="0.75" width="468.5" height="176.5" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4"/>
+  <rect x="514" y="22" width="4" height="18" rx="2" fill="#0D9488"/>
+  <text x="528" y="36" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A">Product · 产品设计与业务闭环</text>
+  <text x="934" y="35" text-anchor="end" font-family="Segoe UI, sans-serif" font-size="10.5" font-weight="600" fill="#0D9488" letter-spacing="0.8">DEFINE</text>
+  <line x1="514" y1="52" x2="934" y2="52" stroke="#F1F5F9" stroke-width="1.2"/>
+
+  <!-- Item 1 -->
+  <circle cx="520" cy="76" r="3.2" fill="#0D9488"/>
+  <text x="534" y="80" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" fill="#334155"><tspan font-weight="700" fill="#0F172A">一线需求洞察</tspan> — 业务访谈、PRD / 原型、B 端状态机与多租户</text>
+
+  <!-- Item 2 -->
+  <circle cx="520" cy="112" r="3.2" fill="#0D9488"/>
+  <text x="534" y="116" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" fill="#334155"><tspan font-weight="700" fill="#0F172A">AI 交互与容错</tspan> — 零模型门禁、歧义追问确认与优雅降级体验</text>
+
+  <!-- Item 3 -->
+  <circle cx="520" cy="148" r="3.2" fill="#0D9488"/>
+  <text x="534" y="152" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" fill="#334155"><tspan font-weight="700" fill="#0F172A">体验与成本权衡</tspan> — 平衡延迟、Token 成本、幻觉边界与商业 ROI</text>
+</svg>
